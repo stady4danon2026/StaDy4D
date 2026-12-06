@@ -248,7 +248,7 @@ python script/viz_worst_nc.py
 @inproceedings{sigma2026,
   title     = {SIGMA: Self-supervised In-context Grounded Map Aggregation},
   author    = {Anonymous},
-  booktitle = {NeurIPS 2026 (under review)},
+  booktitle = {Under review},
   year      = {2026}
 }
 ```

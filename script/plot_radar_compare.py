@@ -283,7 +283,7 @@ fig.legend(handles=legend_handles, loc="lower center",
            bbox_to_anchor=(0.5, 0.015), ncol=3, frameon=False,
            fontsize=14, handlelength=2.0, columnspacing=1.5)
 
-out_pdf = Path("<REPO_ROOT>/_NeurIPS__StaDy___Sigma/src/radar_compare.pdf")
+out_pdf = Path("<REPO_ROOT>/outputs/radar_compare.pdf")
 out_png = Path("<REPO_ROOT>/outputs/radar_compare.png")
 out_png.parent.mkdir(parents=True, exist_ok=True)
 fig.subplots_adjust(left=0.04, right=0.96, top=0.98, bottom=0.10)
