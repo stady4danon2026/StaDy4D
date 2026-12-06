@@ -245,8 +245,8 @@ python script/viz_worst_nc.py
 ## 9. Citation
 
 ```bibtex
-@inproceedings{sigma2026,
-  title     = {SIGMA: Self-supervised In-context Grounded Map Aggregation},
+@inproceedings{anonymous2026stady4d,
+  title     = {{$\Sigma$}StaDy4D: Towards Complete 4D Static-Dynamic Reconstruction},
   author    = {Anonymous},
   booktitle = {Under review},
   year      = {2026}
